@@ -1,0 +1,9 @@
+# Directories
+
+`/cpp/`: C++ source code.
+
+`/pascal/`: Pascal source code.
+
+`/python/`: Python source code.
+
+`/vimrc`:Config for the editor `Vim`.
