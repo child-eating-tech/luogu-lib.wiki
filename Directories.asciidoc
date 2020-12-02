@@ -6,4 +6,4 @@
 
 `/python/`: Python source code.
 
-`/vimrc`:Config for the editor `Vim`.
+`/vimrc`: Config for the editor `Vim`.
